@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Wardrobe">
+  <rect width="512" height="512" rx="120" fill="#C4694A" />
+  <g
+    fill="none"
+    stroke="#FBF6EF"
+    stroke-width="26"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path d="M256 150c-24 0-43-19-43-43s19-43 43-43 43 19 43 43c0 20-13 33-28 39-9 4-15 8-15 17v10" />
+    <path d="M256 173 108 356a14 14 0 0 0 11 23h274a14 14 0 0 0 11-23L256 173Z" />
+  </g>
+</svg>
