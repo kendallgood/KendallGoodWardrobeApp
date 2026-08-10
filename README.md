@@ -50,9 +50,10 @@ npm run preview      # http://localhost:4173/KendallGoodWardrobeApp/
 
 ### Putting it on your phone
 
-Push to `main` and the included GitHub Actions workflow publishes to GitHub
-Pages at `https://<user>.github.io/KendallGoodWardrobeApp/`. Enable it once
-under **Settings → Pages → Source → GitHub Actions**.
+Enable Pages once under **Settings → Pages → Source → GitHub Actions**. After
+that, every push to the repository's default branch — whatever it is named —
+publishes to `https://<user>.github.io/KendallGoodWardrobeApp/`. You can also
+trigger a deploy by hand from the **Actions** tab.
 
 Then open that URL on your phone and:
 

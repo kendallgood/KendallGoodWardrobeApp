@@ -1,8 +1,10 @@
 name: Deploy to GitHub Pages
 
+# Deploys whatever branch the repository treats as its default, so this keeps
+# working whether that branch is called main or something else. Pushes to any
+# other branch are skipped by the job condition below, before any work runs.
 on:
   push:
-    branches: [main]
   workflow_dispatch:
 
 # Allow the workflow to publish to Pages.
@@ -18,6 +20,9 @@ concurrency:
 
 jobs:
   build:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
